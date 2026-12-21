@@ -4,6 +4,7 @@ A modern, offline-playable **Graphical Retrofit** of the classic 1977 Business B
 
 This project preserves the authentic 1977 command-line parser, gameplay mechanics, and original prose, while pairing the retro CRT terminal with a full set of dark-fantasy illustrations for every cave, monster, and special event.
 
+ ([Play it live in your browser!](https://dahotmailer.github.io/Magic-Caves-1977-Graphical-Retrofit-Edition/))
 ---
 
 ## Background & Provenance
@@ -60,7 +61,7 @@ During the conversion from Business BASIC to modern Python and JavaScript, a few
 
 In the spirit of openness with the retro-computing and open-source community, this project was built through a human-directed collaboration with AI tools:
 
-* **Creative Direction, Curation & Testing:** **Jeroen van Dinther** — initiated the project, directed the conversion from Business BASIC (first to Python, then to a graphical web retrofit), defined the visual style, reviewed and iterated on image consistency (removing modern elements, text, and extra people to preserve the solitary 1977 dungeon atmosphere), and playtested the final build.
+* **Creative Direction, Curation & Testing:** **Jeroen van Dinther (DaHotmailer)** — initiated the project, directed the conversion from Business BASIC (first to Python, then to a graphical web retrofit), defined the visual style, reviewed and iterated on image consistency (removing modern elements, text, and extra people to preserve the solitary 1977 dungeon atmosphere), and playtested the final build.
 * **Code Conversion & Web Application:** **Google Gemini** — translated the 1977 Business BASIC source code, identified and fixed the original bugs, and built the standalone HTML/CSS/JS split-screen interface and automatic asset loader.
 * **Illustrations:** **Nano Banana 2** — generated the 50 dark-fantasy illustrations (39 caves, 8 monsters, and 3 event screens) under iterative art direction.
 
@@ -72,4 +73,4 @@ No other AI models or external libraries were used.
 
 * **Original Game:** *Magic Caves* © 1977 **John B. Trenholme**
 * **Source Preservation:** **gschmidl** (1999) and **Jason Dyer** ([Renga in Blue](https://bluerenga.blog/2026/11/19/magic-caves-1977/))
-* **Graphical Retrofit & Direction:** **Jeroen van Dinther** (with Gemini & Nano Banana 2)
+* **Graphical Retrofit & Direction:** **Jeroen van Dinther (DaHotmailer)** (with Gemini & Nano Banana 2)
