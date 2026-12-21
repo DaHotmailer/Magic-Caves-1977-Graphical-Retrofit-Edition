@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 MAGIC CAVES (1977) - Original by John B. Trenholme
-Geconverteerd van Business BASIC (1977) naar Python 3 voor moderne systemen.
+Converted from Business BASIC (1977) to Python 3 for modern systems.
+Original Game & Concept : Copyright © 1977 John B. Trenholme (Business BASIC)
 
-Gebruik:
+Use:
     python magic_caves.py
 """
 
