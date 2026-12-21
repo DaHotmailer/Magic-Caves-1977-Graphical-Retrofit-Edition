@@ -20,7 +20,7 @@ This project preserves the authentic 1977 command-line parser, gameplay mechanic
 
 ## Features
 
-* **100% Faithful 1977 Gameplay:** Classic one- or two-word verb/noun parser (`Move Down` / `M D`, `Get Lamp` / `G L`, `Use Wand` / `U W`, etc.), 3D $5 \times 5 \times 5$ cave grid generation, treasures, weapons, magic words, the wizard, and even the original hidden debug map command (`Z`).
+* **100% Faithful 1977 Gameplay:** Classic one- or two-word verb/noun parser (`Move Down` / `M D`, `Get Lamp` / `G L`, `Use Wand` / `U W`, etc.), 3D 5×5×5 cave grid generation, treasures, weapons, magic words, the wizard, and even the original hidden debug map command (`Z`).
 * **Split-Screen Retro UI:** Modern 16:9 dark-fantasy illustrations on top, paired with a retro CRT terminal (switchable between Green, Amber, and Modern themes, with toggleable CRT scanlines) underneath.
 * **Fully Offline & Zero Dependencies:** Runs directly in any modern browser by opening `magic_caves_gfx.html` — no server, build step, or API keys required.
 * **Automatic Asset Loading:** Automatically loads all 39 caves (`cave_1.jpg`–`cave_39.jpg`), 8 monsters (`monster_*.jpg`), and 3 special event screens (`event_wizard.jpg`, `event_dark.jpg`, `event_death.jpg`) from the `assets/` folder, with a built-in procedural canvas fallback if an image is missing.
