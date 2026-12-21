@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <!--
   Magic Caves (1977) — Graphical Retrofit Edition
-  ===============================================
-  Original Game & Concept : Copyright © 1977 John B. Trenholme (Business BASIC)
-  Source Preservation     : gschmidl (1999) & Jason Dyer (Renga in Blue blog:
-                            https://bluerenga.blog/2026/11/19/magic-caves-1977/)
-  Graphical Retrofit      : Jeroen van Dinther (DaHotmailer)(Creative Direction, Curation & Testing)
-  AI Tools Used           : Google Gemini (Code conversion & HTML/JS interface)
-                            Nano Banana 2 (Cave, monster & event illustrations)
+  =====================================================================
+  Original Game & Concept: Copyright © 1977 John B. Trenholme
+  Source Preservation:     1999 archive by gschmidl; published by
+                           Jason Dyer (https://bluerenga.blog/2026/11/19/magic-caves-1977/)
+  Retrofit & Adaptation:   Built by Jeroen van Dinther (DaHotmailer), assisted by
+                           AI tools (Gemini for code conversion, bug fixes,
+                           and HTML/JS architecture; Nano Banana 2 for
+                           background artwork generation).
+  =====================================================================
 -->
 <html lang="en">
 <head>
@@ -119,9 +121,10 @@
   .viewport-wrap {
     position: relative;
     width: 100%;
-    height: 44vh;
+    aspect-ratio: 16 / 9;
+    height: auto;
     min-height: 220px;
-    max-height: 420px;
+    max-height: 54vh;
     background: #040507;
     border-bottom: 2px solid var(--border);
     overflow: hidden;
@@ -133,7 +136,7 @@
   #scene-canvas {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     display: block;
   }
   #scene-img {
@@ -141,7 +144,7 @@
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
     opacity: 0;
     transition: opacity 0.35s ease;
     pointer-events: none;
