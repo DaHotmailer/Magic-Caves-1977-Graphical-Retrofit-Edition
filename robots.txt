@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dahotmailer.github.io/Magic-Caves-1977-Graphical-Retrofit-Edition/sitemap.xml
