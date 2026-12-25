@@ -273,7 +273,7 @@ class MagicCavesGame:
         self.M_word = "".join(chr(65 + self.fna(26)) for _ in range(3 + self.fna(5)))
         self.N_word = "".join(chr(65 + self.fna(26)) for _ in range(3 + self.fna(5)))
 
-        # Bugfix t.o.v. origineel uit 1977 (regel 0850 zette Z6 i.p.v. Z5)
+        # Bug fix relative to the 1977 original (line 0850 set Z6 instead of Z5)
         while True:
             self.X5 = self.fna(self.X0)
             self.Y5 = self.fna(self.Y0)
