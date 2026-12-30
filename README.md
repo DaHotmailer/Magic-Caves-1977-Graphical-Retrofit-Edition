@@ -56,9 +56,10 @@ This project was created out of enthusiasm for retro computing and digital prese
 
 * **Original Game & Concept:** Copyright © 1977 **John B. Trenholme** **(licensed via Sam Trenholme)**.
 * **Historical Source Preservation:** Preserved in 1999 by **gschmidl** and published by **Jason Dyer** on his blog: [Magic Caves (1977) — Bluerenga](https://bluerenga.blog/2026/11/19/magic-caves-1977/).
-* **Retrofit & Adaptation:** Directed, tested, modified, and assembled by **Jeroen van Dinther (DaHotmailer)**.
+* **Retrofit & Adaptation:** Copyleft 2026 **Jeroen van Dinther (DaHotmailer)** (for human-authored modifications, bug fixes, and adaptation), directed, tested, and assembled from the 1977 original.
+* **Artwork:** Location illustrations generated with Nano Banana 2 and dedicated to the public domain (CC0) so they may be freely reused or remixed.
 * **AI Tooling Used:**
-  * **Gemini:** Used for converting the 1977 BASIC logic, bug fixing, building the HTML/CSS/JavaScript architecture, implementing the Web Audio API SFX engine, JSON save/load system, and responsive touch UI.
+  * **Gemini Pro:** Used for converting the 1977 BASIC logic, bug fixing, building the HTML/CSS/JavaScript architecture, implementing the Web Audio API SFX engine, JSON save/load system, and responsive touch UI.
   * **Nano Banana 2:** Used to generate the 50 dark-fantasy cave, monster, and event illustrations as well as the oil lamp favicon.
 
 **SPDX-License-Identifier: GPL-2.0-or-later**
