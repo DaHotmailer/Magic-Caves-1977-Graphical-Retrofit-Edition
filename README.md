@@ -54,9 +54,16 @@ The parser reads the first letter of each word (one or two words at a time):
 
 This project was created out of enthusiasm for retro computing and digital preservation, with full transparency regarding both historical sources and modern tooling:
 
-* **Original Game & Concept:** Copyright © 1977 **John B. Trenholme**.
+* **Original Game & Concept:** Copyright © 1977 **John B. Trenholme** **(licensed via Sam Trenholme)**.
 * **Historical Source Preservation:** Preserved in 1999 by **gschmidl** and published by **Jason Dyer** on his blog: [Magic Caves (1977) — Bluerenga](https://bluerenga.blog/2026/11/19/magic-caves-1977/).
-* **Retrofit & Adaptation:** Directed, tested, and assembled by **Jeroen van Dinther (DaHotmailer)**.
+* **Retrofit & Adaptation:** Directed, tested, modified, and assembled by **Jeroen van Dinther (DaHotmailer)**.
 * **AI Tooling Used:**
   * **Gemini:** Used for converting the 1977 BASIC logic, bug fixing, building the HTML/CSS/JavaScript architecture, implementing the Web Audio API SFX engine, JSON save/load system, and responsive touch UI.
   * **Nano Banana 2:** Used to generate the 50 dark-fantasy cave, monster, and event illustrations as well as the oil lamp favicon.
+
+**SPDX-License-Identifier: GPL-2.0-or-later**
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
